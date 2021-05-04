@@ -13,5 +13,9 @@ export PGDATA='/pgsql/data'
 
 ssh -i "dan_key_pair.pem" centos@ec2-34-240-75-195.eu-west-1.compute.amazonaws.com -L35432:localhost:5432
 
+### pg_dump
+```
+sudo -u postgres -i
 
+```
 
